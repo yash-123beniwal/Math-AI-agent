@@ -15,10 +15,14 @@ A sophisticated mathematical problem-solving application that intelligently rout
 - *Modern React Frontend*: Clean and intuitive user interface
 
 ## Demo
-![REACT FRONTEND](image.png)
-![REACT FRONTEND WHEN MATH QUESTION IS ANSWERED](image-1.png)
-![REACT FRONTEND WHEN A RANDOM, NON-MATH-RELATED QUESTION IS ASKED.](image-2.png)
-![: REACT FRONTEND WHEN A FEEDBACK IS TAKEN](image-3.png)
+![REACT FRONTEND]<img width="1008" height="441" alt="image" src="https://github.com/user-attachments/assets/456eff80-f7b3-4900-96ff-8bbd3f18a22e" />
+
+![REACT FRONTEND WHEN MATH QUESTION IS ANSWERED]<img width="1018" height="692" alt="image" src="https://github.com/user-attachments/assets/e8266e6a-7fa9-4394-998b-90cd3d8482e1" />
+
+![REACT FRONTEND WHEN A RANDOM, NON-MATH-RELATED QUESTION IS ASKED.]<img width="1006" height="599" alt="image" src="https://github.com/user-attachments/assets/b1922f68-53bc-4d31-a8f5-e7bb1a4c0544" />
+
+![: REACT FRONTEND WHEN A FEEDBACK IS TAKEN]<img width="1017" height="698" alt="image" src="https://github.com/user-attachments/assets/3cf57f6d-4573-4781-8f70-4d4aed0dbf6e" />
+
 
 
 
